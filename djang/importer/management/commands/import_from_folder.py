@@ -15,14 +15,14 @@ class Command(BaseCommand):
 
 
     def add_arguments(self, parser):
-        parser.add_argument("mode",  type=str)
+        # parser.add_argument("mode",  type=str)
         parser.add_argument("path",  type=str)
         parser.add_argument("force_override",nargs='?', 
             help="Overwrite existing reports",)
 
     def handle(self, *args, **options):
             p=options["path"]
-            m=options["mode"]
+            # m=options["mode"]
             
             count = failed = 0
             pyxl = calamine = 0
